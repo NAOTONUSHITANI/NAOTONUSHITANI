@@ -1,6 +1,6 @@
-### Hi, I'm Naoto 👋
+### Hi, I'm Naoto
 
-University student from Japan, currently in Melbourne on a working holiday.
+University student from Japan, currently in Melbourne.
 
 I do live coding (mostly Strudel and TidalCycles) and spend a lot of time building things with AI tools.
 
